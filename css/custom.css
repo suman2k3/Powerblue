@@ -129,18 +129,136 @@ html.translated-rtl {
         white-space: nowrap !important;
     }
 }
-@media (max-width: 767px) {
-    ul.header-social-icons {
-        display: inline-flex !important;
-        align-items: center;
-        margin: 5px 0 0 5px !important;
+
+/* Mobile & Tablet Header Fix (<= 991px) */
+@media (max-width: 991px) {
+    #header .header-body {
+        min-height: 0 !important;
+        padding: 6px 0 !important;
     }
-    ul.header-social-icons li.social-icons-facebook,
-    ul.header-social-icons li.social-icons-twitter {
+    #header .header-body:before {
+        opacity: 0.95 !important;
+    }
+    #header .header-container > .header-row {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        flex-wrap: nowrap !important;
+        position: relative !important;
+    }
+    #header .header-column:first-child {
+        flex: 0 0 auto !important;
+        width: auto !important;
+    }
+    #header .header-column:nth-child(2) {
+        flex: 1 1 auto !important;
+        width: auto !important;
+    }
+    #header .header-logo {
+        margin: 0 !important;
+        float: none !important;
+        width: auto !important;
+        height: auto !important;
+    }
+    #header .header-logo img {
+        width: 130px !important;
+        height: auto !important;
+        margin: 0 !important;
+    }
+    #header .header-nav {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        flex-wrap: nowrap !important;
+        gap: 8px;
+        margin: 0 !important;
+        padding: 0 !important;
+        min-height: 0 !important;
+    }
+    #header ul.header-social-icons {
+        order: 1 !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        float: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    #header ul.header-social-icons li.social-icons-facebook,
+    #header ul.header-social-icons li.social-icons-twitter {
         display: none !important;
     }
-    ul.header-social-icons li.header-translate-item {
+    #header ul.header-social-icons li.header-translate-item {
         display: inline-block !important;
-        margin-left: 0 !important;
+        margin: 0 !important;
+    }
+    #header .goog-te-gadget > span {
+        display: none !important;
+    }
+    #header .header-nav > .pull-right {
+        order: 2 !important;
+        float: none !important;
+        margin: 0 !important;
+    }
+    #header .topcb {
+        margin: 0 !important;
+        padding: 5px 10px !important;
+        font-size: 12px !important;
+        line-height: 18px !important;
+        height: 30px !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        gap: 4px;
+        white-space: nowrap !important;
+    }
+    #header .header-btn-collapse-nav {
+        order: 3 !important;
+        float: none !important;
+        margin: 0 !important;
+        height: 30px !important;
+        padding: 0 10px !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+    #header .header-nav-main {
+        order: 4 !important;
+        position: absolute !important;
+        top: calc(100% + 6px) !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        background: #ffffff !important;
+        padding: 0 15px !important;
+        margin: 0 !important;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12) !important;
+        z-index: 999 !important;
+    }
+}
+
+@media (max-width: 575px) {
+    #header .header-container {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+    #header .header-logo img {
+        width: 105px !important;
+    }
+    #header .header-nav {
+        gap: 5px;
+    }
+    #header .goog-te-gadget .goog-te-combo {
+        font-size: 11px !important;
+        padding: 2px 4px !important;
+        height: 28px !important;
+        max-width: 98px !important;
+    }
+    #header .topcb {
+        padding: 4px 7px !important;
+        font-size: 11px !important;
+        height: 28px !important;
+    }
+    #header .header-btn-collapse-nav {
+        height: 28px !important;
+        padding: 0 8px !important;
     }
 }

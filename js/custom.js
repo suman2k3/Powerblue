@@ -3,6 +3,7 @@ function googleTranslateElementInit() {
     if (window.google && window.google.translate) {
         new window.google.translate.TranslateElement({
             pageLanguage: 'en',
+            includedLanguages: 'en,ja,fr,de,ar,ko,zh-CN,es,pt',
             autoDisplay: false
         }, 'google_translate_element');
     }
